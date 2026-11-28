@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.qbitai.com/?p=505928": "2026-10-28T18:03:31.057701+00:00",
-    "http://www.geekpark.net/news/373066": "2026-10-28T18:03:33.093069+00:00",
-    "http://www.geekpark.net/news/373059": "2026-10-28T18:03:33.093079+00:00",
-    "https://sspai.com/post/117725": "2026-10-28T18:03:34.554311+00:00",
-    "https://sspai.com/post/116990": "2026-10-28T18:03:34.554324+00:00",
-    "urn:latent-space:post:post_d7ad54dc-42ae-4086-8e74-156baa218337": "2026-10-28T18:03:35.253144+00:00",
-    "urn:latent-space:post:post_76eb7299-a6e5-42ff-813a-a35462bdda42": "2026-10-28T18:03:35.253153+00:00",
-    "urn:latent-space:post:pod_ep_01a17e24-16fc-71e3-bdc8-f0c1aeee546c": "2026-10-28T18:03:35.253154+00:00",
-    "https://huggingface.co/blog/nvidia/nemotron-transcribe-granary": "2026-10-28T18:03:36.603013+00:00",
-    "https://status.claude.com/incidents/phg1y2yh07n2": "2026-10-28T18:03:37.275547+00:00",
-    "https://blogs.nvidia.com/?p=99523": "2026-10-28T18:03:37.609663+00:00",
     "http://www.geekpark.net/news/373085": "2026-10-29T04:56:28.158904+00:00",
     "http://www.geekpark.net/news/373084": "2026-10-29T04:56:28.158914+00:00",
     "https://sspai.com/prime/story/how-to-analyze-health-data-with-agent": "2026-10-29T04:56:29.468622+00:00",
@@ -789,8 +778,13 @@
     "https://sspai.com/post/119651": "2026-11-28T06:55:59.438466+00:00",
     "https://sspai.com/post/119686": "2026-11-28T06:55:59.438472+00:00",
     "urn:latent-space:post:post_e91b280a-b9b3-42b4-b3dc-8a8e7577f764": "2026-11-28T06:55:59.989689+00:00",
-    "urn:latent-space:post:pod_ep_01a21efa-24c7-769b-afbe-cd7e135e4e85": "2026-11-28T06:55:59.989698+00:00"
+    "urn:latent-space:post:pod_ep_01a21efa-24c7-769b-afbe-cd7e135e4e85": "2026-11-28T06:55:59.989698+00:00",
+    "https://www.qbitai.com/?p=513577": "2026-11-28T19:42:13.240657+00:00",
+    "https://www.qbitai.com/?p=513555": "2026-11-28T19:42:13.240663+00:00",
+    "https://www.qbitai.com/?p=513535": "2026-11-28T19:42:13.240664+00:00",
+    "https://www.qbitai.com/?p=513507": "2026-11-28T19:42:13.240665+00:00",
+    "https://www.qbitai.com/?p=513484": "2026-11-28T19:42:13.240666+00:00"
   },
   "arena_prev": [],
-  "last_updated": "2026-11-28T06:56:43.692954+00:00"
+  "last_updated": "2026-11-28T19:42:19.670555+00:00"
 }
