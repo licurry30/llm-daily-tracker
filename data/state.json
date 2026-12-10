@@ -1,9 +1,5 @@
 {
   "seen": {
-    "https://www.qbitai.com/?p=508466": "2026-11-08T17:45:30.271076+00:00",
-    "http://www.geekpark.net/news/373653": "2026-11-08T17:45:32.120324+00:00",
-    "https://status.openai.com//incidents/01M6XVDCKRT3PSB0YP8J30GTD5": "2026-11-08T17:45:36.306983+00:00",
-    "https://status.claude.com/incidents/kw2lxj1th04c": "2026-11-08T17:45:36.534962+00:00",
     "http://www.geekpark.net/news/373644": "2026-11-09T05:20:29.713064+00:00",
     "http://www.geekpark.net/news/373687": "2026-11-09T05:20:29.713072+00:00",
     "http://www.geekpark.net/news/373683": "2026-11-09T05:20:29.713075+00:00",
@@ -753,8 +749,24 @@
     "http://arxiv.org/abs/2612.13449v1": "2026-12-09T10:22:05.695714+00:00",
     "http://arxiv.org/abs/2612.13444v1": "2026-12-09T10:22:05.695716+00:00",
     "http://arxiv.org/abs/2612.13423v1": "2026-12-09T10:22:05.695717+00:00",
-    "http://arxiv.org/abs/2612.13392v1": "2026-12-09T10:22:05.695719+00:00"
+    "http://arxiv.org/abs/2612.13392v1": "2026-12-09T10:22:05.695719+00:00",
+    "https://www.qbitai.com/?p=516225": "2026-12-10T02:36:49.516261+00:00",
+    "https://www.qbitai.com/?p=516214": "2026-12-10T02:36:49.516268+00:00",
+    "https://www.qbitai.com/?p=516191": "2026-12-10T02:36:49.516270+00:00",
+    "https://www.qbitai.com/?p=516185": "2026-12-10T02:36:49.516272+00:00",
+    "https://www.qbitai.com/?p=516163": "2026-12-10T02:36:49.516273+00:00",
+    "http://www.geekpark.net/news/375151": "2026-12-10T02:36:58.407612+00:00",
+    "http://www.geekpark.net/news/375149": "2026-12-10T02:36:58.407619+00:00",
+    "http://www.geekpark.net/news/375150": "2026-12-10T02:36:58.407622+00:00",
+    "http://www.geekpark.net/news/375142": "2026-12-10T02:36:58.407624+00:00",
+    "https://sspai.com/post/120288": "2026-12-10T02:36:59.674515+00:00",
+    "https://sspai.com/post/120244": "2026-12-10T02:36:59.674521+00:00",
+    "urn:latent-space:post:post_afd5cdc5-ffe3-4047-a3ec-d02670222a57": "2026-12-10T02:37:00.158946+00:00",
+    "https://huggingface.co/blog/Dharma-AI/lenovo-nvidia-hackathon-thinkstation-pgx": "2026-12-10T02:37:01.572586+00:00",
+    "https://huggingface.co/blog/ibm-research/cuga-agents-that-wake-up": "2026-12-10T02:37:01.572596+00:00",
+    "129951ed9999fb03ecd3cd7cec838531ebf111fc": "2026-12-10T02:37:02.913616+00:00",
+    "47980a944781f144d25d6be462e45e4684d23192": "2026-12-10T02:37:02.913622+00:00"
   },
   "arena_prev": [],
-  "last_updated": "2026-12-09T10:22:05.696035+00:00"
+  "last_updated": "2026-12-10T02:37:48.302081+00:00"
 }
