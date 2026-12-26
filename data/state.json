@@ -1,9 +1,5 @@
 {
   "seen": {
-    "http://www.geekpark.net/news/374431": "2026-11-24T22:03:36.324422+00:00",
-    "https://sspai.com/post/119492": "2026-11-24T22:03:37.784511+00:00",
-    "https://huggingface.co/blog/nvidia/microduck-obstacle-avoidance": "2026-11-24T22:03:40.113253+00:00",
-    "https://status.claude.com/incidents/fbvlx4wx4zx5": "2026-11-24T22:03:40.883587+00:00",
     "http://www.geekpark.net/news/374470": "2026-11-25T07:39:12.415463+00:00",
     "http://www.geekpark.net/news/374462": "2026-11-25T07:39:12.415470+00:00",
     "http://www.geekpark.net/news/374438": "2026-11-25T07:39:12.415473+00:00",
@@ -709,8 +705,12 @@
     "https://www.qbitai.com/?p=519455": "2026-12-25T18:29:25.095590+00:00",
     "https://www.qbitai.com/?p=519436": "2026-12-25T18:29:25.095592+00:00",
     "https://sspai.com/post/121577": "2026-12-25T18:29:27.871761+00:00",
-    "https://sspai.com/post/121353": "2026-12-25T18:29:27.871769+00:00"
+    "https://sspai.com/post/121353": "2026-12-25T18:29:27.871769+00:00",
+    "https://www.qbitai.com/?p=519593": "2026-12-26T05:05:27.883342+00:00",
+    "https://www.qbitai.com/?p=519541": "2026-12-26T05:05:27.883349+00:00",
+    "https://www.qbitai.com/?p=519504": "2026-12-26T05:05:27.883351+00:00",
+    "https://sspai.com/post/121563": "2026-12-26T05:05:30.951843+00:00"
   },
   "arena_prev": [],
-  "last_updated": "2026-12-25T18:29:31.584320+00:00"
+  "last_updated": "2026-12-26T05:06:04.338446+00:00"
 }
