@@ -1,16 +1,5 @@
 {
   "seen": {
-    "https://www.qbitai.com/?p=512916": "2026-11-26T07:28:51.470611+00:00",
-    "https://www.qbitai.com/?p=512897": "2026-11-26T07:28:51.470619+00:00",
-    "https://www.qbitai.com/?p=512840": "2026-11-26T07:28:51.470622+00:00",
-    "https://www.qbitai.com/?p=512828": "2026-11-26T07:28:51.470624+00:00",
-    "https://www.qbitai.com/?p=512819": "2026-11-26T07:28:51.470626+00:00",
-    "http://www.geekpark.net/news/374500": "2026-11-26T07:28:53.875745+00:00",
-    "https://sspai.com/post/117510": "2026-11-26T07:28:55.443347+00:00",
-    "https://sspai.com/post/119560": "2026-11-26T07:28:55.443354+00:00",
-    "urn:latent-space:post:pod_ep_01a214b9-5541-758c-b9a3-1d85f48144ff": "2026-11-26T07:28:56.125156+00:00",
-    "urn:latent-space:post:post_b346515a-5480-4fa6-830e-a144eacab773": "2026-11-26T07:28:56.125165+00:00",
-    "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin": "2026-11-26T07:28:57.155113+00:00",
     "https://www.qbitai.com/?p=513021": "2026-11-26T21:06:47.425900+00:00",
     "https://www.qbitai.com/?p=512981": "2026-11-26T21:06:47.425909+00:00",
     "https://www.qbitai.com/?p=512972": "2026-11-26T21:06:47.425912+00:00",
@@ -676,8 +665,14 @@
     "https://www.qbitai.com/?p=519664": "2026-12-26T17:28:56.631192+00:00",
     "https://www.qbitai.com/?p=519644": "2026-12-26T17:28:56.631199+00:00",
     "https://www.qbitai.com/?p=519626": "2026-12-26T17:28:56.631201+00:00",
-    "urn:latent-space:post:pod_ep_01a2998b-bd11-710e-ab3f-383c11dfe75a": "2026-12-27T04:53:30.051505+00:00"
+    "urn:latent-space:post:pod_ep_01a2998b-bd11-710e-ab3f-383c11dfe75a": "2026-12-27T04:53:30.051505+00:00",
+    "https://www.qbitai.com/?p=519794": "2026-12-27T17:52:47.468133+00:00",
+    "https://www.qbitai.com/?p=519778": "2026-12-27T17:52:47.468140+00:00",
+    "https://www.qbitai.com/?p=519770": "2026-12-27T17:52:47.468143+00:00",
+    "https://www.qbitai.com/?p=519757": "2026-12-27T17:52:47.468145+00:00",
+    "https://sspai.com/post/121442": "2026-12-27T17:52:49.467597+00:00",
+    "https://status.claude.com/incidents/vvbkfxvwkx5m": "2026-12-27T17:52:52.469192+00:00"
   },
   "arena_prev": [],
-  "last_updated": "2026-12-27T04:54:32.097743+00:00"
+  "last_updated": "2026-12-27T17:52:53.923674+00:00"
 }
